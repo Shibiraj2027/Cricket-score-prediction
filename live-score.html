@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Live Score</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Dashboard</a>
+  <a href="players.html">Players</a>
+  <a href="live-score.html">Live Score</a>
+  <a href="points-table.html">Points Table</a>
+</nav>
+
+<div class="container">
+  <h1>🏏 Live Score</h1>
+
+  <div class="card">
+    <h2 id="liveScore">Loading score...</h2>
+  </div>
+
+  <div class="card">
+    <h3>Win Prediction</h3>
+    <button onclick="predictWin()">Predict Win</button>
+    <p id="prediction"></p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
